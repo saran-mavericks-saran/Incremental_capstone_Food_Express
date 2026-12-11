@@ -1,0 +1,9 @@
+name= "Food_Express"
+version= "1.0.0"
+discription= "Food Express is a console based food delivary data application"
+readme="README.md"
+requires_python= ">=3.13"
+dependencies= [
+    "pyodbc>=5.1.0",
+    "python-dotenv>=1.0.1",
+]

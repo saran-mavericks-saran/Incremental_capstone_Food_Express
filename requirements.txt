@@ -1,0 +1,7 @@
+# Core dependencies
+pyodbc>=5.1.0
+python-dotenv>=1.0.1
+
+# Testing & coverage (for evaluation demo)
+pytest>=8.0.0
+pytest-cov>=5.0.0
